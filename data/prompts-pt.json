@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cafe-especial-16x9",
+    "uso": "Comercial de produto",
+    "proporcao": "16:9",
+    "imagem_gpt26": "Fotografia editorial 4K de uma xícara artesanal de cerâmica sobre mesa de madeira maciça, luz solar matinal atravessando vapor fino, nitidez 300 DPI.",
+    "video_minimax_h3": "Movimento lento de câmera para frente enquanto o café coado cai na xícara. Foley: líquido quente tocando a porcelana e leve tilintar de colher. Ambiente: som suave de cafeteria pela manhã.",
+    "duracao_seg": 8
+  },
+  {
+    "id": "reels-vertical-9x16",
+    "uso": "Reels / TikTok / Shorts",
+    "proporcao": "9:16",
+    "imagem_gpt26": "Plano vertical 4K de skatista atravessando passarela urbana ao pôr do sol com reflexos dourados no concreto, lente 35mm cinematográfica.",
+    "video_minimax_h3": "Travelling lateral suave acompanhando o deslize constante sobre o concreto. Foley: rodinhas de uretano rolando no piso e batida seca do tail. Ambiente: brisa de fim de tarde e cidade ao fundo.",
+    "duracao_seg": 10
+  },
+  {
+    "id": "capa-quadrada-1x1",
+    "uso": "Capa de álbum e social",
+    "proporcao": "1:1",
+    "imagem_gpt26": "Arte arquitetônica minimalista 4K de estufa botânica de vidro banhada em luz âmbar, textura fina pronta para impressão em 300 DPI.",
+    "video_minimax_h3": "Zoom delicado no centro enquanto folhas tropicais balançam suavemente. Foley: farfalhar leve de folhas e gotas caindo no vidro. Ambiente: jardim tranquilo ao amanhecer.",
+    "duracao_seg": 6
+  },
+  {
+    "id": "estender-cena-21x9",
+    "uso": "Continuidade multi-plano",
+    "proporcao": "21:9",
+    "imagem_gpt26": "Quadro anamórfico 4K de estação ferroviária litorânea ao entardecer com reflexo alaranjado sobre o mar calmo.",
+    "video_minimax_h3": "Continuar o movimento panorâmico para a direita acompanhando o trem chegando à plataforma. Foley: trilhos metálicos desacelerando e freio pneumático. Ambiente: ondas suaves e gaivotas distantes.",
+    "duracao_seg": 12
+  }
+]
